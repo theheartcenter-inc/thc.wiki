@@ -1,6 +1,6 @@
 We're using [agora](https://agora.io) to provide live guided meditation to those impacted by incarceration.
 
-Agora gives us 10,000 minutes of livestreaming for free each month, so it'd be nice to keep our access tokens secure so we don't get milked dry by random people on the internet.
+Agora gives us 10,000 minutes of livestreaming for free each month. It'd be nice to keep our access tokens secure so we don't get milked dry by random people on the internet.
 
 <br>
 
