@@ -4,6 +4,8 @@
 
 <br>
 
-# The Heart Center – mobile app
+<h1 align="center">The Heart Center – Flutter app</h1>
 
-If there's information relating to this project that we want to refer back to later, we'll add it here!
+<p align="center"> 
+  If there's information relating to this project that we want to refer back to later, we'll add it here!
+</p>
