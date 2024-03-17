@@ -1,5 +1,5 @@
 <p align="center"> 
-  <image src="https://theheartcenter.one/wp-content/uploads/2022/10/cropped-heart-center-300x300px-Okha-Butler-1.png" alt="thc logo" width="25%" />
+  <image src="https://theheartcenter.one/wp-content/uploads/2022/10/cropped-heart-center-300x300px-Okha-Butler-1.png" alt="thc logo" width="33%" />
 </p>
 
 <br>
