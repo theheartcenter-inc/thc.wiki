@@ -34,6 +34,6 @@ git submodule init && git submodule update
 
 <br>
 
-And that's it!
+## Troubleshooting
 
 If you're running into issues, feel free to reach out on Slack (since we probably just forgot to give you access).
