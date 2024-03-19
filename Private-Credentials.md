@@ -23,6 +23,7 @@ git clone --recursive https://github.com/theheartcenter-one/thc.git
 Navigate into the repository's root folder: something like `cd path/to/thc/`
 
 ```sh
+git checkout main
 git fetch && git pull
 ```
 
