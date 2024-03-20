@@ -16,4 +16,4 @@
 
 <br>
 
-### Grand Total: $25
+### Grand Total: $25 (plus Agora recording fees)
