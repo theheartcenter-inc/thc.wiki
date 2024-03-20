@@ -12,8 +12,4 @@
 | [Google Play Store](https://play.google.com/console) publishing | $25 publishing fee | — |  | $25 |
 | [Apple App Store](https://developer.apple.com/support/fee-waiver) publishing | $100 publishing fee | $100 annually | free for nonprofits | $0 |
 
-#### subtotal (before discounts): $125, plus ~$80 per month
-
-<br>
-
-### Grand Total: $25 (plus Agora recording fees)
+Things could get pricey if we choose to record every livestream; otherwise the total cost is $25.
