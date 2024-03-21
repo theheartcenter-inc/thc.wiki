@@ -14,5 +14,6 @@ flutterfire configure
 ```
 Select **the-heart-center-app (The Heart Center App)** during configuration and select _all_ platforms for configuration support.
 
+[Firebase Docs](https://firebase.google.com/docs/flutter/setup?platform=ios)
 
 
