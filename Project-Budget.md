@@ -5,7 +5,7 @@
 | service | base cost | additional cost | discounts | $ needed to publish |
 |---|---|---|---|:---:|
 | [Agora](https://www.agora.io/en/pricing/broadcast-streaming/) | free for first 10,000 minutes | $50 per 10,000 minutes (monthly) |  | $0 |
-| [Agora Cloud Recording](https://docs.agora.io/en/cloud-recording/overview/pricing) | — | $135 per 10,000 minutes (monthly) | could [process the raw video data](https://docs.agora.io/en/interactive-live-streaming/develop/stream-raw-audio-and-video?platform=flutter#implement-raw-data-processing) instead | $0 |
+| [Agora Cloud Recording](https://docs.agora.io/en/cloud-recording/overview/pricing) | — | $135 per 10,000 minutes (monthly) |  | $0 |
 | [Firebase](https://firebase.google.com/pricing) (storage) | 1 GB free | $0.17 per GB per month |  | $0 |
 | [Firebase](https://cloud.google.com/firestore/pricing#pricing_by_location) (file updates) | 20,000 free updates per day | $0.01 per 10,000 updates |  | $0 |
 | [GitHub](https://github.com/pricing) | — | ~$70 per month (for a team of 20 devs) | free for open-source projects | $0 |
