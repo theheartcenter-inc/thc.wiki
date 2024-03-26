@@ -1,10 +1,14 @@
-## Business Logic Components!
+<p align="center"> 
+  <image src="https://github.com/theheartcenter-one/thc/assets/10457200/b1bba798-b28e-457f-8e02-0fdd43961a2a" alt="BLoCs" width="67%" />
+</p>
 
-A Business Logic Component (BLoC) is a chunk of code that helps to manage the state of the app without directly interacting with the UI.
-
-Flutter is open-source: anyone can publish a package, so we have lots of BLoC state management options.
+<p align="center"> 
+A Business Logic Component (BLoC) is a chunk of code that helps to manage the state of the app without directly controlling the UI.
+</p>
 
 <br>
+
+Flutter is open-source: anyone can publish a package, so we have lots of BLoC state management options.
 
 #### Built-in classes
 
