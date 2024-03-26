@@ -8,6 +8,8 @@ A Business Logic Component (BLoC) is a chunk of code that helps to manage the st
 
 <br>
 
+## Flutter BLoCs
+
 Flutter is open-source: anyone can publish a package, so we have lots of BLoC state management options.
 
 #### Built-in classes
