@@ -35,6 +35,27 @@ git submodule init && git submodule update
 
 <br>
 
+## Updating the submodule
+
+If you've already loaded the submodule, but an object from `AgoraCredentials` or `FirebaseCredentials` is causing issues, you can do the same process without `git submodule init`:
+
+#### 1. Double-check that the main repo is up-to-date
+
+Navigate into the repository's root folder: something like `cd path/to/thc/`
+
+```sh
+git checkout main
+git fetch && git pull
+```
+
+#### 2. Update the submodule
+
+```sh
+git submodule update
+```
+
+<br>
+
 ## Troubleshooting
 
 If you're running into issues, feel free to reach out on Slack (since we probably just forgot to give you access).
