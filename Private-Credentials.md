@@ -11,7 +11,7 @@ Agora gives us 10,000 minutes of livestreaming for free each month—it'd be nic
 You can do it with the following command:
 
 ```sh
-git clone --recursive https://github.com/theheartcenter-one/thc.git
+git clone --recursive https://github.com/theheartcenter-inc/thc.git
 ```
 
 <br>
