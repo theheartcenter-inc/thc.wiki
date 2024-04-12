@@ -30,7 +30,8 @@ git fetch && git pull
 #### 2. Load the submodule
 
 ```sh
-git submodule init && git submodule update
+git submodule init
+git submodule update
 ```
 
 <br>
