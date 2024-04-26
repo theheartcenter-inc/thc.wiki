@@ -39,6 +39,6 @@ And when you publish an open-source package, the doc comments are automatically 
 
 <br>
 
-### Doc comment conventions
+# Doc comment conventions
 
 Doc comments should be written in complete sentences, and they should be useful (as per the [style guide](https://github.com/flutter/flutter/wiki/Style-guide-for-Flutter-repo#avoid-useless-documentation) from the wiki in the Flutter source code repository).
