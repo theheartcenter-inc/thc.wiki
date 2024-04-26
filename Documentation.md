@@ -36,3 +36,9 @@ You can see the documentation any time you hover your mouse on the relevant text
 ![Dart doc comments](https://github.com/theheartcenter-one/thc/assets/10457200/d8a7dc64-a4fe-4ba2-801a-fa58323d1a10)
 
 And when you publish an open-source package, the doc comments are automatically published online too! (See [pub.dev/documentation/provider](https://pub.dev/documentation/provider/latest/) as an example.)
+
+<br>
+
+### Doc comment conventions
+
+Doc comments should be written in complete sentences, and they should be useful (as per the [style guide](https://github.com/flutter/flutter/wiki/Style-guide-for-Flutter-repo#avoid-useless-documentation) from the wiki in the Flutter source code repository).
