@@ -14,7 +14,7 @@ Flutter is open-source: anyone can publish a package, so we have lots of BLoC st
 
 #### Built-in classes
 
-You can make a BLoC in Flutter without any third-party libraries, by using a combination of `ChangeNotifier` and `InheritedWidget`.
+You can make a BLoC in Flutter without any third-party libraries, by using a combination of `ValueNotifier` and `InheritedWidget`.
 
 #### [provider](https://pub.dev/packages/provider)
 
@@ -22,7 +22,7 @@ You can make a BLoC in Flutter without any third-party libraries, by using a com
 
 > If you are new to Flutter… this is probably the approach you should start with. The provider package is easy to understand and it doesn’t use much code. It also uses concepts that are applicable in every other approach.
 
-The **provider** package builds off of Flutter's `InheritedWidget` to make new classes that are easier to work with and don't require as much code to set up, including `Provider`, `ProviderBuilder`, and `Consumer`.
+The **provider** package builds off of Flutter's `InheritedWidget` to offer new classes that are easier to work with and don't require as much code to set up, including `Provider` and `Consumer`.
 
 #### [flutter_bloc](https://bloclibrary.dev)
 
@@ -63,4 +63,6 @@ This is what terms like "boilerplate" and "spaghetti code" were made to describe
 
 ## This project
 
-We're using the **provider** package to simplify app state management, along with some ideas borrowed from **flutter_bloc**. Classes such as `Cubit` and `BlocProvider` can be found in [**bloc.dart**](https://github.com/theheartcenter-one/thc/blob/main/lib/models/bloc.dart).
+We're using the **provider** package to simplify app state management.
+
+`ValueNotifier` is almost identical to `Cubit`, so we can get the same functionality without any extra dependencies!
