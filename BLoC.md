@@ -29,7 +29,7 @@ The **provider** package builds off of Flutter's `InheritedWidget` to offer new 
 Just like how **provider** builds on top of default widgets, **flutter_bloc** builds off of **provider** widgets to make new classes:
 - `Bloc` takes UI events as inputs and then outputs a stream of states that can rebuild widgets with new values.
 - `Cubit` is similar but more simple: instead of defining events, you create a `Cubit` object and then use object methods to create new states.
-- `BlocProvider`, `BlocBuilder`, and `BlocConsumer` were copied from the **provider** package and then adapted to work with `Bloc`s and `Cubit`s.
+- `BlocProvider` and `BlocConsumer` were copied from the **provider** package and then adapted to work with `Bloc`s and `Cubit`s.
 
 #### [riverpod](https://riverpod.dev)
 
